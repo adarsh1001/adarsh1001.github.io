@@ -1,956 +1,520 @@
 <!DOCTYPE html>
-<!--[if lt IE 8 ]><html class="no-js ie ie7" lang="en"> <![endif]-->
-<!--[if IE 8 ]><html class="no-js ie ie8" lang="en"> <![endif]-->
-<!--[if (gte IE 8)|!(IE)]><!--><html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adarsh Pal Singh · Senior Backend Engineer</title>
+  <meta name="description" content="Adarsh Pal Singh is a senior backend engineer with 6+ years of experience building high-throughput systems in Go and Clojure, including GoFood's discovery platform at Gojek.">
+  <meta name="author" content="Adarsh Pal Singh">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0c0f" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://adarsh.is/">
 
-   <!--- Basic Page Needs
-   ================================================== -->
-   <meta charset="utf-8">
-	<title>man adarsh_pal_singh</title>
-	<meta name="description" content="">
-	<meta name="author" content="">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adarsh.is/">
+  <meta property="og:title" content="Adarsh Pal Singh · Senior Backend Engineer">
+  <meta property="og:description" content="Backend engineer building systems that serve millions of requests a day. Go, Clojure, Elasticsearch, Kafka.">
+  <meta property="og:image" content="https://adarsh.is/assets/img/adarsh.jpg">
+  <meta name="twitter:card" content="summary">
 
-   <!-- Mobile Specific Metas
-   ================================================== -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
-	<!-- CSS
-    ================================================== -->
-   <link rel="stylesheet" href="css/default.css">
-	<link rel="stylesheet" href="css/layout.css">
-   <link rel="stylesheet" href="css/media-queries.css">
-   <link rel="stylesheet" href="css/magnific-popup.css">
+  <script>
+    // Apply a saved theme choice before first paint (avoids a flash).
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
 
-   <!-- Script
-   ================================================== -->
-	<script src="js/modernizr.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 
-   <!-- Favicons
-	================================================== -->
-	<link rel="shortcut icon" href="favicon.ico" >
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Adarsh Pal Singh",
+    "jobTitle": "Senior Software Engineer (Backend)",
+    "url": "https://adarsh.is/",
+    "email": "mailto:adarshpal.singh@pm.me",
+    "alumniOf": "IIIT Hyderabad",
+    "sameAs": [
+      "https://github.com/adarsh1001",
+      "https://www.linkedin.com/in/adarsh-pal-singh-3b1522172/"
+    ]
+  }
+  </script>
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-   <!-- Header
-   ================================================== -->
-   <header id="home">
+  <span id="top" class="top-anchor" aria-hidden="true"></span>
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" aria-label="adarsh.is: back to top">
+        <span class="nav__prompt">~/</span>adarsh<span class="nav__dot">.</span>is<span class="nav__path" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Sections">
+        <a href="#experienced">experienced</a>
+        <a href="#fluent">fluent</a>
+        <a href="#published">published</a>
+        <a href="#building">building</a>
+        <a href="#curious">curious</a>
+        <a href="#reachable">reachable</a>
+        <!-- resume.pdf link hidden until the public version is ready: <a class="nav__menu-only" href="resume.pdf" target="_blank" rel="noopener">resume.pdf ↗</a> -->
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+        <!-- resume.pdf link hidden until the public version is ready: <a class="btn btn--ghost btn--sm nav__resume" href="resume.pdf" target="_blank" rel="noopener">resume.pdf</a> -->
+        <button class="theme-toggle" type="button" aria-label="Theme: auto" title="Theme: auto">
+          <svg class="i-auto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg>
+          <svg class="i-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-      <nav id="nav-wrap">
+  <main id="main">
+    <!-- ───────────────────────────── HERO ───────────────────────────── -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Senior Software Engineer · Backend</p>
+          <h1 class="hero__title">Adarsh&nbsp;Pal<br>Singh<span class="accent">.</span></h1>
+          <p class="hero__lede">
+            I build backend systems that stay fast and reliable at scale.
+            For six years I worked on <strong>GoFood at Gojek</strong>: the homepage, search and
+            restaurant listings that handle <strong>millions of requests a day</strong>, and led the
+            development of flagship products like GoFood Flash and GoFood Hemat.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#experienced">See my work <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="mailto:adarshpal.singh@pm.me">Get in touch</a>
+          </div>
+          <ul class="hero__meta mono" aria-label="Quick facts">
+            <li><span>loc</span> New Delhi, India</li>
+            <li><span>exp</span> 6+ years</li>
+            <li><span>lang</span> Go · Clojure</li>
+          </ul>
+        </div>
 
-         <a class="mobile-btn" href="#nav-wrap" title="Show navigation">Show navigation</a>
-	      <a class="mobile-btn" href="#" title="Hide navigation">Hide navigation</a>
-
-         <ul id="nav" class="nav">
-            <li class="current"><a class="smoothscroll" href="#home">Home</a></li>
-            <li><a class="smoothscroll" href="#about">About</a></li>
-            <li><a class="smoothscroll" href="#resume">Experience</a></li>
-            <li><a class="smoothscroll" href="#portfolio">Works</a></li>
-            <li><a class="smoothscroll" href="#testimonials">Testimonials</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="Resume.pdf" target="_blank">Resume</a></li>
-         </ul> <!-- end #nav -->
-
-      </nav> <!-- end #nav-wrap -->
-
-      <div class="row banner">
-         <div class="banner-text">
-            <h1 class="responsive-headline">I'm Adarsh Pal Singh.</h1>
-            <h3>I'm currently pursuing my <span>MS (by Research)</span> from <span>IIIT Hyderabad</span>, India. I've done some 
-               cool stuff during the 5 years of my engineering so please scroll down 
-            to learn more <a class="smoothscroll" href="#about">about me</a>!</h3>
-            <hr />
-            <ul class="social">
-               <li><a href="https://www.facebook.com/adarsh1001" target="_blank"><i class="fa fa-facebook"></i></a></li>
-               <!--<li><a href="#"><i class="fa fa-twitter"></i></a></li>-->
-               <!--<li><a href="#"><i class="fa fa-google-plus"></i></a></li>-->
-               <li><a href="https://www.linkedin.com/in/adarsh-pal-singh-3b1522172/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-               <!--<li><a href="#"><i class="fa fa-instagram"></i></a></li>-->
-               <!--<li><a href="#"><i class="fa fa-dribbble"></i></a></li>-->
-               <li><a href="https://github.com/adarsh1001" target="_blank"><i class="fa fa-github"></i></a></li>
-               <li><a href="mailto:adarshpalsingh1996@gmail.com"><i class="fa fa-envelope"></i></a></li>
-            </ul>
-         </div>
+        <div class="term" id="terminal" aria-label="Interactive terminal">
+          <div class="term__bar">
+            <span class="term__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term__title mono">adarsh@portfolio: ~</span>
+            <span class="term__hint mono" aria-hidden="true">press <kbd>/</kbd></span>
+          </div>
+          <div class="term__body mono" id="term-body" role="log" aria-live="polite"></div>
+          <form class="term__input mono" id="term-form" autocomplete="off">
+            <label for="term-in"><span class="term__ps">➜</span> <span class="term__cwd">~</span></label>
+            <input id="term-in" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command" placeholder="type 'help'">
+          </form>
+        </div>
       </div>
 
-      <p class="scrolldown">
-         <a class="smoothscroll" href="#about"><i class="icon-down-circle"></i></a>
-      </p>
-
-   </header> <!-- Header End -->
-
-
-   <!-- About Section
-   ================================================== -->
-   <section id="about">
-
-      <div class="row">
-
-         <div class="three columns">
-
-            <img class="profile-pic"  src="images/adarsh_pro.jpg" alt="" />
-
-         </div>
-
-         <div class="nine columns main-col">
-
-            <h2>My Journey In A Nutshell</h2>
-
-            <p align="left">I'm a Bachelor's + MS by Research Dual Degree ECE student at IIIT Hyderabad, India. My MS is on the 
-               topic of Machine Learning for Smarter and More Efficient IoT Systems. 
-               I've published 2 papers as part of my MS and am currently working on my thesis. I've 
-               been the recepient of the Dean's List Award 6 times in a row for my academic performance. 
-               During the course of my engineering, I served in 2 different companies as an intern. The first one was 
-               the Linux Foundation where I interned for about 6 months in 2018. This was a remote open source internship 
-               wherein I collaborated with a team from Huawei (OPNFV Project) to develop a cloud-native stack for edge devices. 
-               I received the Gambia Community Award for my contributions to OPNFV and was the only undergrad speaker selected by
-               the Linux Foundation to deliver talks at the Open Networking Summit and the OPNFV Plugfest. In the 
-               summer of 2019, I interned in the AI/ML team of Ernst & Young, Bangalore. I had a dual role
-               of a DevOps as well as a Machine Learning Engineer.</p>
-
-            <p align="left">I'm an avid book reader. Some of my favorites include The Scarlet Letter, Maud's Line, The Girl On The Train, 
-               Surely You're Joking Mr. Feynman and The Martian. I also love reading Japanese manga. One Piece is my absolute 
-               favorite. I own an Ibanez acoustic guitar and can be found strumming to the Beatles or Oasis in the afternoons if 
-               I'm not in the badminton court or hooked to some Netflix series.</p>
-
-            <div class="row">
-
-               <div class="columns download">
-                  <p>
-                     <a href="Resume.pdf" target="_blank" class="button"><i class="fa fa-download"></i>Download Resume</a>
-                  </p>
-               </div>
-
-            </div> <!-- end row -->
-
-         </div> <!-- end .main-col -->
-
+      <div class="wrap">
+        <dl class="stats">
+          <div class="stat">
+            <dt>scale</dt>
+            <dd><span data-words="Ones,Tens,Hundreds,Thousands,Millions">Millions</span></dd>
+            <p>of requests a day, served by the GoFood discovery APIs I worked on</p>
+          </div>
+          <div class="stat">
+            <dt>flagship feature</dt>
+            <dd><span data-count="15" data-suffix=" min">15 min</span></dd>
+            <p>delivery with GoFood Flash, a premium mode I owned end to end</p>
+          </div>
+          <div class="stat">
+            <dt>p99 latency</dt>
+            <dd><span data-count="30" data-prefix="−" data-suffix="%">−30%</span></dd>
+            <p>on dish search, by tuning ES queries and index partitioning</p>
+          </div>
+          <div class="stat">
+            <dt>citations</dt>
+            <dd><span data-count="130" data-suffix="+">130+</span></dd>
+            <p>of my published research, per Google Scholar</p>
+          </div>
+        </dl>
       </div>
-
-   </section> <!-- About Section End-->
-
-
-   <!-- Resume Section
-   ================================================== -->
-   <section id="resume">
-
-      <!-- Education
-      ----------------------------------------------- -->
-      <div class="row education">
-
-         <div class="three columns header-col">
-            <h1>Education</h1>
-         </div>
-
-         <div class="nine columns main-col">
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>International Institute of Information Technology (IIIT), Hyderabad</h3>
-                  <h3><img src="images/jobs/iiit.png" alt="Engg@IIIT" width="150"/></h3>
-                  <p class="info">B.Tech. (Hons.) & MS by Research in ECE <span>&bull;</span> <em class="date">Aug 2016 - Jun 2020</em></p>
-
-                  <p align="left">
-                  Pursuing a dual degree programme in electronics and communication engineering. I have a <b>CGPA of 9.27/10</b> and 
-                  have been the recepient of the <b>Dean's List Award</b> 6 times in a row (semesters 3 to 8). Some of my favorite 
-                  subjects include: Statistical Methods in AI, Data Warehousing and Data Mining, Computer Vision, Algorithms and 
-                  Operating Systems, Communication Networks, Embedded Hardware Design, Linear Algebra and Graph Theory. My MS 
-                  is on the topic of Machine Learning for Smarter and More Efficient IoT Systems. I've <b>published 2 international papers</b> as part of my MS. 
-                  I received the <b>Research List Award</b> for publishing my first paper during my undergrad. 
-                  I also served as the <b>Head TA</b> for the course Embedded Hardware Design in Monsoon 2017. My primary 
-                  job was to design lab experiments centered around Arduino and Xilinx Zedboard and take lab sessions every week.
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-         </div> <!-- main-col end -->
-
-      </div> <!-- End Education -->
-
-
-      <!-- Work
-      ----------------------------------------------- -->
-      <div class="row work">
-
-         <div class="three columns header-col">
-            <h1>Work Experience</h1>
-         </div>
-
-         <div class="nine columns main-col">
-
-            <div class="row item">
-
-               <div class="twelve columns">
-               
-                  <h3>Ernst & Young</h3>
-                  <h3><img src="images/jobs/ey.png" alt="Intern@EY" width="150"/></h3>
-                  <p class="info">Machine Learning & DevOps Intern <span>&bull;</span> <em class="date">Bangalore, India</em> <span>&bull;</span> <em class="date">May 2019 - Aug 2019</em></p>
-
-                  <p align="left">
-                     I was selected from campus for this internship among a pool of 300 IIITians. I interned for around 3 months 
-                     in the AI/ML team of E&Y. 
-                     Worked on the problem of clustering in high dimensional sentence embeddings
-                     (BERT, USE, XLNet). Also worked on optimizing the time and space complexity
-                     of some core algorithms like Nearest Neighbor for large databases. In the DevOps role,
-                     I dockerized a deep learning application and implemented an end-to-end CI/CD pipeline from scratch 
-                     in Azure DevOps.
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>The Linux Foundation</h3>
-                  <h3><img src="images/jobs/lf.png" alt="Intern@LF" width="150"/></h3>
-                  <p class="info">Edge Cloud Networking Intern <span>&bull;</span> <em class="date"><b><a href="https://github.com/opnfv/clover/tree/master/edge/sample" target="_blank" style="color: rgb(7, 89, 109)">Remote</a></b></em> <span>&bull;</span> <em class="date">May 2018 - Dec 2018</em></p>
-
-                  <p align="left">
-                  I was selected as an <b><a href="https://wiki.opnfv.org/display/DEV/Intern+Project%3A+Edge+cloud+native+cluster" target="_blank" style="color: rgb(7, 89, 109)">LFN intern</a></b>
-                  in the OPNFV project for a period of 6 months. The crux of my work was to implement a kubernetes-based 
-                  small-footprint edge cluster supporting cloud-native framework and develop exemplar microservice-oriented 
-                  applications for the edge as well as the edge-cloud paradigm of the future. 
-                  In the first phase, a versatile Ansible script was developed to form a k8s cluster out of 2+ Raspberry Pi 3 
-                  devices. Exemplar microservice apps, containerized using Docker, were developed and tested on this edge cluster. 
-                  In particular, a low-latency real-time video streaming app employing UV4L was developed and tested. 
-                  The next phase focused on an edge-cloud paradigm for ML apps. A demo was created for ONS-18 which involved containerizing 
-                  a YOLO-based real-time object detector for this edge as well as GKE (with Nvidia P100 GPU) and highlighting 
-                  the pros and cons of a collaborative ML paradigm.</p>
-                  <p align="left">
-                  I received the <b><a href="https://wiki.opnfv.org/display/DEV/Gambia+Award+Winners" target="_blank" style="color: rgb(7, 89, 109)">Gambia Community Award</a></b> in the intern category. 
-                  I also got 2 opportunities to present my work- 
-                  one at the <b><a href="https://sched.co/FmsC" target="_blank" style="color: rgb(7, 89, 109)">Open Networking Summit</a></b>, 
-                  Amsterdam and another at the <b><a href="https://wiki.lfnetworking.org/display/LN/Topic+Proposals+for+Jan+%2719" target="_blank" style="color: rgb(7, 89, 109)">OPNFV Plugfest</a></b>, Paris and was the only 
-                  undergrad speaker in both the places.
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-         </div> <!-- main-col end -->
-
-      </div> <!-- End Work -->
-
-      <!-- Research Work
-      ----------------------------------------------- -->
-      <div class="row research work">
-
-         <div class="three columns header-col">
-            <h1>Research Experience</h1>
-         </div>
-
-         <div class="nine columns main-col">
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>SPCRC Lab, IIIT Hyderabad</h3>
-                  <h3><img src="images/jobs/iiit.png" alt="MS@SPCRC" width="150"/></h3>
-                  <p class="info">Research Student <span>&bull;</span> <em class="date">Hyderabad, India</em> <span>&bull;</span> <em class="date">May 2017 - May 2020</em></p>
-
-                  <p align="left">
-                  Pursuing research under Dr. Sachin Chaudhari on the application of machine learning towards smarter and more efficient
-                  IoT systems. As of August 2019, I'm a full-time Research Assistant in the SPCRC lab and have been 
-                  overseeing various government and industry sponsored projects as well. 
-                  Published two papers as part of my MS: one on the problem of offloading trained machine learning models to 
-                  constrained sensor nodes for data transmission reduction and another on machine learning-based human occupancy 
-                  estimation in rooms using non-intrusive sensor nodes. 
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>Norwegian University of Science and Technology (NTNU), Trondheim</h3>
-                  <h3><img src="images/jobs/ntnu.png" alt="Intern@NTNU" width="150"/></h3>
-                  <p class="info">Research Intern <span>&bull;</span> <em class="date">Trondheim, Norway</em> <span>&bull;</span> <em class="date">May 2018 - Jun 2018</em></p>
-
-                  <p align="left">
-                     Worked under Prof. Stefan Werner and Dr. Frank Kraemer on robust machine
-                     learning-based IoT systems that work on a collaboration of edge and cloud.
-                     Also explored the problem of transfer learning in machine learning-based IoT applications.
-                  </p>
-
-               </div>
-
-            </div> <!-- item end -->
-
-            <div class="row item">
-
-               <div class="twelve columns">
-
-                  <h3>Publications</h3>
-                  
-                     <ol>
-                        <li><a href="https://dl.acm.org/doi/abs/10.1145/3341105.3373967" target="_blank" style="color: rgb(7, 89, 109)">
-                           Embedded Machine Learning-Based Data Reduction In Application-Specific Constrained IoT Networks</a>,
-                           in proceedings of the 35th ACM Symposium on Applied Computing (SAC ’20), Czech Republic, 2020.</li>
-                        <li><a href="https://ieeexplore.ieee.org/document/8644432" target="_blank" style="color: rgb(7, 89, 109)">
-                           Machine Learning-Based Occupancy Estimation Using Multivariate Sensor Nodes</a>, in proceedings of the 2018 IEEE Globecom
-                        Workshops (full paper in CCNCPS), Abu Dhabi, 2018.</li>
-                     </ol>
-                  
-
-               </div>
-
-            </div> <!-- item end -->
-
-         </div> <!-- main-col end -->
-
-      </div> <!-- End Work -->
-
-
-      <!-- Skills
-      ----------------------------------------------- -->
-      <div class="row skills">
-
-         <div class="three columns header-col">
-            <h1>Skills</h1>
-         </div>
-
-         <div class="nine columns main-col">
-
-            <p>I'm inclined towards Software Development, DevOps and Machine Learning.
-            </p>
-
-				<div class="bars">
-
-				   <ul class="skills">
-					   <li><span class="bar-expand photoshop"></span><em>Python3</em></li>
-                  <li><span class="bar-expand illustrator"></span><em>C, C++</em></li>
-						<li><span class="bar-expand wordpress"></span><em>Docker, Kubernetes</em></li>
-						<li><span class="bar-expand css"></span><em>Ansible, Jenkins, Azure DevOps</em></li>
-						<li><span class="bar-expand html5"></span><em>ML (Scikit, TF, PyTorch)</em></li>
-                  <li><span class="bar-expand jquery"></span><em>Linux SysAdmin</em></li>
-					</ul>
-
-				</div><!-- end skill-bars -->
-
-			</div> <!-- main-col end -->
-
-      </div> <!-- End skills -->
-
-   </section> <!-- Resume Section End-->
-
-
-   <!-- Portfolio Section
-   ================================================== -->
-   <section id="portfolio">
-
-      <div class="row">
-
-         <div class="twelve columns collapsed">
-
-            <h1>Some stuff that I've developed and talks that I've delivered. <br>
-            <small>{Tap the images to expand!}</small>
-         </h1>
-            <!-- portfolio-wrapper -->
-            <div id="portfolio-wrapper" class="bgrid-quarters s-bgrid-thirds cf">
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-01" title="">
-                        <img alt="" src="images/portfolio/arduino.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>micro-learn</h5>
-                              <p>A Python Library for Embedded Machine Learning</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-                </div> <!-- item end -->
-                
-          	   <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-02" title="">
-                        <img alt="" src="images/portfolio/paris.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>OPNFV Plugfest, Paris 2019</h5>
-                              <p>Lightning Talk: Edge Cloud-Native Cluster</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-03" title="">
-                        <img alt="" src="images/portfolio/amsterdam.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>Open Networking Summit, Amsterdam 2018</h5>
-                              <p>Lightning Talk: Edge of Tomorrow</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-04" title="">
-                        <img alt="" src="images/portfolio/cluster.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>Raspberry Pi Kubernetes Cluster</h5>
-                              <p>LFN Project</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-05" title="">
-                        <img alt="" src="images/portfolio/segment.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>Hand Segmentation Using RefineNet</h5>
-                              <p>Computer Vision Course Project</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-06" title="">
-                        <img alt="" src="images/portfolio/globecom.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>IEEE Globecom, Abu Dhabi 2018</h5>
-                              <p>Paper Presentation: Machine Learning-Based Occupancy Estimation</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-07" title="">
-                        <img alt="" src="images/portfolio/cansat.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>NASA's CanSat Competition 2018</h5>
-                              <p>World Rank 24</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-08" title="">
-                        <img alt="" src="images/portfolio/song.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>Song Popularity Predictor</h5>
-                              <p>Statistical Methods in AI Course Project</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-09" title="">
-                        <img alt="" src="images/portfolio/eigen.png">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>Faster Matrix Algebra Library For Symmetric Matrices In Eigen</h5>
-                              <p>Personal C++ Project</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-                </div>  <!-- item end -->
-                
-                <!--
-                <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-09" title="">
-                        <img alt="" src="images/portfolio/crypto.jpg">
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-          					      <h5>Understanding And Predicting Trends In Cryptocurrency Prices</h5>
-                              <p>Data Mining Course Project</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="icon-plus"></i></div>
-                     </a>
-
-                  </div>
-                </div>  item end -->
-                
-                <hr />
-                <p align="center">
-                <a class="button" href="blog.html">Visit My Blog</a></p>
-
-            </div> <!-- portfolio-wrapper end -->
-
-         </div> <!-- twelve columns end -->
-
-
-         <!-- Modal Popup
-	      --------------------------------------------------------------- -->
-
-         <div id="modal-01" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-arduino.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>micro-learn: A Python Library for Embedded Machine Learning</h4>
-			      <p align="left">
-                  micro-learn is a Python library for converting trained machine learning models into inference code that can 
-                  run on microcontrollers in real time.
-               </p>
-               <p align="left">
-                  ML algorithms typically require heavy computing and memory resources in the training phase, 
-                  far greater than what a typical microcontroller can offer. However, post training, many of these 
-                  algorithms boil down to simple parameters that require simple arithmetic & logical operations for inference. 
-                  These can easily run on microcontrollers in real time. The purpose of this library is to convert ML models 
-                  (trained using scikit-learn) directly into Arduino inference code.
-               </p>
-               <p align="left">
-                  All the inference algorithms are optimized for microcontrollers and require least possible arithmetic computations. 
-                  Division operations have been converted to multiplications since the latter is much more computationally efficient. 
-                  Note that all the algorithms are exact and not approximate. Please refer to my ACM paper for theoretical and 
-                  practical foundations regarding this procedure.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Embedded Systems, Machine Learning, Scikit-Learn, Python</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="https://dl.acm.org/doi/abs/10.1145/3341105.3373967" target="_blank">Paper</a>
-               <a href="https://github.com/adarsh1001/micro-learn" target="_blank">&nbsp;&nbsp;&nbsp;&nbsp;Code</a>
-               <a href="https://medium.com/@adarshpalsingh1996/micro-learn-getting-started-with-machine-learning-on-arduino-52167bc34c1d" target="_blank">&nbsp;&nbsp;&nbsp;&nbsp;Blog</a>
-		         <a class="popup-modal-dismiss">Close</a>
+    </section>
+
+    <!-- ───────────────────────────── WORK ───────────────────────────── -->
+    <section class="section" id="experienced">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker mono">01 <span>// experienced</span></p>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="job">
+            <div class="job__when mono">2020 — 2026</div>
+            <div class="job__card">
+              <div class="job__head">
+                <h3>Gojek <span class="muted">(GoTo Group)</span></h3>
+                <p class="job__role">Senior Software Engineer</p>
+                <p class="job__loc mono">Gurgaon, India · SDE I → II → III, two early promotions</p>
+              </div>
+
+              <div class="team">
+                <div class="team__head">
+                  <h4>GoFood Consumer Discovery</h4>
+                  <span class="mono muted">Sept 2021 — Apr 2026</span>
+                </div>
+                <ul class="bullets">
+                  <li>Built and maintained GoFood's discovery surfaces (the homepage, restaurant listings and search), which handle <b>millions of requests a day</b>.</li>
+                  <li>Owned <b>GoFood Flash</b> end to end, GoFood's <b>premium delivery offering</b> that promises food within 15 minutes. I led the backend and coordinated product, frontend and ML.</li>
+                  <li>Led the backend for <b>GoFood Hemat</b> (launched as GoFood Pas), the platform's <b>flagship affordability feature</b>. Its dish-first, all-inclusive pricing was a first in the industry and needed changes across the whole food ecosystem.</li>
+                  <li>Cut <b>p99 latency by ~30%</b> on the heavy menu-item search API by rewriting the Elasticsearch queries and partitioning the index by traffic pattern, with zero downtime.</li>
+                  <li>Refactored several downstream APIs on my own initiative so the service could call them <b>concurrently</b>. This cut the restaurant listing API's p99 by <b>~25%</b>.</li>
+                  <li>Led the migration of personalization from Elasticsearch LTR to Turing, Gojek's in-house ML platform, so data scientists could iterate on models on their own.</li>
+                </ul>
+              </div>
+
+              <div class="team">
+                <div class="team__head">
+                  <h4>GoFood Merchant &amp; Payments</h4>
+                  <span class="mono muted">Jul 2020 — Sept 2021</span>
+                </div>
+                <ul class="bullets">
+                  <li>Maintained GoFood's payment service, which processes transactions asynchronously through Kafka and the GoPay APIs.</li>
+                  <li>Designed an automated pipeline that calculates food-prep-time analytics and shows them to merchants in the GoBiz app. It helped bring <b>P90 prep time down 12%</b>.</li>
+                  <li>Added caching to the merchant backend, which <b>cut load on Postgres and downstream services by ~30%</b>.</li>
+                </ul>
+              </div>
+
+              <div class="highlight">
+                <p class="highlight__k mono">recognition</p>
+                <p>Featured on Gojek's <b>Engineering Recognition Wall</b> for delivering key initiatives and system optimizations in the GoFood Consumer Discovery team.</p>
+              </div>
+
+              <ul class="tags mono" aria-label="Technologies">
+                <li>Go</li><li>Clojure</li><li>Elasticsearch</li><li>Postgres</li><li>Redis</li><li>Kafka</li><li>BigQuery</li><li>Airflow</li><li>gRPC</li>
+              </ul>
             </div>
+          </li>
 
-	      </div><!-- modal-01 End -->
-         
-         <div id="modal-02" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-paris.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>Lightning Talk: "Edge Cloud-Native Cluster", OPNFV Plugfest, Paris 2019</h4>
-			      <p align="left">
-                  One of the biggest perks of interning in the Linux Foundation Networking (LFN) program is that you get a fully 
-                  sponsored trip to an LF event. Not only that, you also get to present your work as a 10-15 minute lightning talk to a 
-                  room full of industry experts! My internship concluded successfully in December 2018 and I began packing my bags 
-                  for this trip in the second week of January itself. 
-               </p>
-               <p align="left">
-                  This time around (2019), the OPNFV plugfest was not a standalone LF event. Rather, a combined OPNFV Plugfest and 
-                  ONAP DDF took place for 4 whole days at Nokia Paris-Saclay. I got to attend tons of exciting talks and tutorials 
-                  that were undertaken by the developers from various companies like Redhat, China Mobile, Huawei, Intel. 
-                  The intern talks were scheduled early morning on the last day of the event. I've 
-                  attached my presentation below which is pretty self-explanatory.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Edge, Ansible, Docker, K8s, YOLOv3, Python, Bash</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="ppts/opnfv_plugfest.pdf" target="_blank">Presentation</a>
-		         <a class="popup-modal-dismiss">Close</a>
+          <li class="job">
+            <div class="job__when mono">2019</div>
+            <div class="job__card">
+              <div class="job__head">
+                <h3>EY <span class="muted">(Ernst &amp; Young)</span></h3>
+                <p class="job__role">Machine Learning Engineer Intern</p>
+                <p class="job__loc mono">Bengaluru, India · May — Aug 2019 · AI-ML Practice team</p>
+              </div>
+              <ul class="bullets">
+                <li>Worked on clustering high-dimensional sentence embeddings for EY CogniStreamer, and on scaling existing machine learning algorithms such as nearest-neighbour search to large datasets.</li>
+                <li>Built a CI/CD pipeline from scratch in Azure DevOps for an end-to-end, Docker-based deep learning application.</li>
+              </ul>
+              <div class="highlight">
+                <p class="highlight__k mono">outcome</p>
+                <p>Offered a <b>pre-placement offer (PPO)</b> on the strength of my work during the internship.</p>
+              </div>
+              <ul class="tags mono" aria-label="Technologies">
+                <li>Python</li><li>Docker</li><li>scikit-learn</li>
+              </ul>
             </div>
+          </li>
 
-	      </div><!-- modal-02 End -->
-
-         <div id="modal-03" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-amsterdam.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>Lightning Talk: "Edge of Tomorrow: Deploying Collaborative Machine Intelligence to the Edge", Open Networking Summit, Amsterdam 2018</h4>
-               
-               <p align="left">
-                  I was only halfway through my LFN internship when one day my mentor, Wenjing Chu, suggested that we should 
-                  submit a talk proposal for the Europe edition of the Open Networking Summit (2018). He was convinced that our
-                  work on edge-cloud and collaborative machine learning was something that companies would be interested in. And 
-                  sure enough, our proposal was accepted by LF to be presented as a 10 minute lightning talk. I've attached our 
-                  presentation below which is pretty much self-explanatory.
-               </p>
-               <p align="left">
-                  P.s. This was the first time I'd ever given a talk in a foreign country to a room full of industry experts. A 
-                  great experience indeed!
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Edge, Ansible, Docker, K8s, YOLOv3, Python, Bash</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="https://events19.linuxfoundation.org/wp-content/uploads/2017/12/Edge-of-Tomorrow.pdf" target="_blank">Presentation</a>
-               <a class="popup-modal-dismiss">Close</a>
+          <li class="job">
+            <div class="job__when mono">2018</div>
+            <div class="job__card">
+              <div class="job__head">
+                <h3>The Linux Foundation</h3>
+                <p class="job__role">Edge/Cloud Networking Intern, OPNFV</p>
+                <p class="job__loc mono">Remote · May — Dec 2018</p>
+              </div>
+              <ul class="bullets">
+                <li>Chosen from a worldwide pool of applicants as an LF Networking intern on the OPNFV project. I worked remotely with a team from Huawei on a small-footprint, Kubernetes-based edge cluster for cloud-native workloads. <a class="inline-link" href="https://wiki.opnfv.org/display/DEV/Intern+Project%3A+Edge+cloud+native+cluster" target="_blank" rel="noopener">project wiki ↗</a></li>
+                <li><b>Phase 1:</b> wrote an Ansible playbook that turns two or more Raspberry Pi 3s into a Kubernetes cluster, then built and tested Dockerized microservices on it, including a low-latency, real-time video streaming app using UV4L.</li>
+                <li><b>Phase 2:</b> explored collaborative machine learning across edge and cloud. I containerized a YOLO-based real-time object detector for both the Pi cluster and GKE (with an Nvidia P100 GPU), and showed the trade-offs between them.</li>
+              </ul>
+              <div class="highlight">
+                <p class="highlight__k mono">recognition</p>
+                <ul>
+                  <li>Received the <b><a href="https://lists.opnfv.org/g/opnfv-tech-discuss/message/22669?p=%2C%2C%2C20%2C0%2C0%2C0%3A%3Acreated%2C%2Cgambia+award%2C20%2C2%2C0%2C29200459" target="_blank" rel="noopener">Gambia Community Award</a></b> (intern category) for contributions to OPNFV.</li>
+                  <li>The <b>only undergraduate speaker</b> at both the Open Networking Summit Europe (Amsterdam, 2018) and the OPNFV Plugfest (Paris, 2019).</li>
+                </ul>
+              </div>
+              <blockquote class="quote">
+                <p>“Adarsh is one of the rare students who not only has the drive to reach far but also the skills and dedication to pull it off. His work to investigate the benefit of edge computing with an online object recognition algorithm is both practical and insightful.”</p>
+                <footer class="mono">Wenjing Chu, Sr. Director of Technology Strategy, Futurewei Technologies</footer>
+              </blockquote>
+              <ul class="tags mono" aria-label="Technologies">
+                <li>Raspberry Pi</li><li>Linux</li><li>Kubernetes</li><li>Ansible</li><li>Bash</li><li>Python</li><li>YOLO</li><li>Google Cloud</li>
+              </ul>
             </div>
+          </li>
 
-	      </div><!-- modal-03 End -->
-
-         <div id="modal-04" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-cluster.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>Raspberry Pi Kubernetes Cluster</h4>
-			      <p align="left">
-                  As the heading suggests, this project revolves around the creation of a kubernetes cluster using 2 or more 
-                  Raspberry Pi devices (ARM-based). After manually playing with docker and kubernetes on the RPi for weeks, I 
-                  developed a versatile Ansible script that can create and disassemble clusters with ease. You can try it out 
-                  yourself if you own at least 2 Raspberry Pi devices. An exemplar containerized app is also included in the repo 
-                  which can help you get started with your own edge cluster-based projects. 
-               </p>
-               <p align="left">
-                  A fully detailed guide and code can be found in the below link.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Ansible, Docker, Kubernetes, Bash</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="https://github.com/opnfv/clover/tree/master/edge/sample" target="_blank">Code</a>
-		         <a class="popup-modal-dismiss">Close</a>
+          <li class="job">
+            <div class="job__when mono">2018</div>
+            <div class="job__card">
+              <div class="job__head">
+                <h3>NTNU <span class="muted">(Norwegian University of Science and Technology)</span></h3>
+                <p class="job__role">Research Intern</p>
+                <p class="job__loc mono">Trondheim, Norway · May — Jun 2018</p>
+              </div>
+              <ul class="bullets">
+                <li>Researched transfer learning for IoT-based machine learning models under Prof. Stefan Werner and Dr. Frank Kraemer.</li>
+                <li>Explored why robust ML-based IoT systems need a collaborative edge-cloud approach.</li>
+              </ul>
             </div>
-
-	      </div><!-- modal-04 End -->
-
-         <div id="modal-05" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-segment.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>Hand Segmentation Using RefineNet</h4>
-			      <p align="left">
-                  The aim of this project was to develop an egocentric hand segmentation model using RefineNet in Python3. 
-                  For this, we worked with two CVPR papers and replicated the results using our own implementation in PyTorch (the 
-                  authors had written the code in Matlab). The PyTorch implementation of RefineNet (which is a multipath 
-                  refinement network over ResNet) was done from scratch. After that, the model was trained on the standard 
-                  Pascal person-parts dataset with a new binary layer of hand and no-hand. The model was further fine-tuned on 
-                  four different ego-centric hands datasets. 
-               </p>
-               <p align="left">
-                  The details about the implementation and the code can be found below.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Computer Vision, Semantic Segmentation, ResNet, RefineNet</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="ppts/hand_segmentation.pdf" target="_blank">Details</a>
-               <a href="https://github.com/adarsh1001/Hand_Segmentation_RefineNet" target="_blank">&nbsp;&nbsp;&nbsp;&nbsp;Code</a>
-		         <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-	      </div><!-- modal-05 End -->
-
-         <div id="modal-06" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-globecom.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>Paper Presentation: "Machine Learning-Based Occupancy Estimation Using Multivariate Sensor Nodes",
-                   IEEE Globecom, Abu Dhabi 2018
-               </h4>
-			      <p align="left">
-                  This was my first international paper. As a rule, if an IEEE or ACM paper gets accepted for publication, 
-                  at least one of the authors is expected to attend the conference and present the paper.
-               </p>
-               <p align="left">
-                  <b>Abstract:</b> In buildings, a large chunk of energy is spent on heating, ventilation and air conditioning systems. 
-                  One way to optimize their usage is to make them demand-driven depending on human occupancy. 
-                  This paper focuses on accurately estimating the number of occupants in a room by leveraging multiple 
-                  heterogeneous sensor nodes and machine learning models. For this purpose, low-cost and non-intrusive 
-                  sensors such as CO2, temperature, illumination, sound and motion were used. The sensor nodes were 
-                  deployed in a room in a star configuration and measurements were recorded for a period of four days. 
-                  A regression based method is proposed for calculating the slope of CO2, a new feature derived from 
-                  real-time CO2 values. Supervised learning algorithms such as LDA, QDA, SVM and random forest (RF) were 
-                  used on several 
-                  different combinations of feature sets. Moreover, multiple performance metrics such as accuracy, F1 score 
-                  and confusion matrix were used to evaluate the performance of our models. Experimental results demonstrate 
-                  a maximum accuracy of 98.4% and a high F1 score of 0.953 for estimating the number of occupants in the room. 
-                  PCA was also applied to evaluate the performance of a dataset with reduced 
-                  dimensionality.
-               </p>
-               <p align="left">
-                  The presentation and the paper link can be found below.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Machine Learning, Internet of Things</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="ppts/globecom.pdf" target="_blank">Presentation</a>
-               <a href="https://ieeexplore.ieee.org/document/8644432" target="_blank">&nbsp;&nbsp;&nbsp;&nbsp;Paper</a>
-		         <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-	      </div><!-- modal-06 End -->
-
-         <div id="modal-07" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-cansat.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>World Rank 24 at NASA's CanSat Competition 2018</h4>
-			      <p align="left">
-                  Worked part-time for around 5 months on the CanSat 2018 mission statement along with 8 other IIITians.
-               </p>
-               <p align="left">
-                  The mission statement of CanSat 2018 was to construct a small satellite containing various sensors such as 
-                  temperature, pressure, accelerometer, voltage and GPS, a microcontroller and a communication radio. A payload 
-                  section was also to be designed for protecting a delicate instrument. During the final launch, an egg was put in this 
-                  section. The CanSat was also armed with a heat shield and a parachute. As per the problem statement, the 
-                  CanSat was to be dropped from a height of around 700m. It was expected to perform a series of manoeuvres such as 
-                  letting go of the heat shield and opening the parachute at certain altitudes, sending telemetry data to the 
-                  ground control every second and most importantly, remain steady enough to ensure that the egg in the payload 
-                  section doesn't break even after impact.
-               </p>
-               <p align="left">
-                  All of us in the CanSat team grew up watching science fiction movies. To create something like this from 
-                  scratch was an amazing experience. I still can't explain the feeling I got when I learnt that the egg in 
-                  our payload section didn't even have a scratch on it! For more details, please visit the following link.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Embedded Systems, Communication, Aerodynamics</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="http://blogs.iiit.ac.in/cansat/" target="_blank">Details</a>
-		         <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-	      </div><!-- modal-07 End -->
-
-         <div id="modal-08" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-song.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>Song Popularity Predictor</h4>
-			      <p align="left">
-                  The aim of this project was to determine the popularity of songs using its musical features as well as other 
-                  song metrics. We started with the analysis of the million song dataset (MSD). The dataset required a lot of 
-                  preprocessing before it could be used in any way. After that, traditional machine learning models were 
-                  trained to classify songs into three categories- highly popular, popular and unpopular. Nearest neighbor 
-                  exhibited the highest accuracy. Next, we moved onto time-series based experiments as the songs are, of 
-                  course, time-series in nature. An LSTM was trained on the time-series features that we had earlier left out. 
-                  Since the MSD dataset was quite old, we collected our own dataset consisting of 889 current hit songs and 
-                  tested different models on that too. The features were extracted using the PyAudioAnalysis library.
-               </p>
-               <p align="left">
-                  The details about the implementation and the code can be found below.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Python3, Machine Learning, Time Series, HDF5</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="ppts/song_popularity.pdf" target="_blank">Details</a>
-               <a href="https://github.com/adarsh1001/Song-Popularity-Predictor" target="_blank">&nbsp;&nbsp;&nbsp;&nbsp;Code</a>
-		         <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-	      </div><!-- modal-08 End -->
-
-         <div id="modal-09" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-eigen.png" alt="" />
-
-		      <div class="description-box">
-			      <h4>Faster Matrix Algebra Library For Symmetric Matrices In C++ Eigen</h4>
-			      <p align="left">
-                  This project was given as a GSoC project by the ATLAS team (part of the Large Hadron Collider project) in 
-                  2018. I was initally trying for this internship but then ended up taking the Linux Foundation internship instead. 
-                  However, I did complete most of the tasks laid out for the project on my own. 
-               </p>
-               <p align="left">
-                  In this project, a standalone C++ class was built which can work with Symmetric Matrices on top of the 
-                  Eigen Library. Working only with the upper/lower triangular part of a symmetric matrix considerably reduces 
-                  the storage space as well as the complexity for different matrix operations. The code exhibits the use 
-                  of templates coupled with operator overloading.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>C++, OOPS, Templates, Polymorphism</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="https://github.com/adarsh1001/Atlas_Eigen" target="_blank">Code</a>
-		         <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-         </div><!-- modal-09 End -->
-         
-         <!--
-         <div id="modal-09" class="popup-modal mfp-hide">
-
-		      <img class="scale-with-grid" src="images/portfolio/modals/m-crypto.jpg" alt="" />
-
-		      <div class="description-box">
-			      <h4>Understanding And Predicting Trends In Cryptocurrency Prices Using Data Mining Techniques</h4>
-			      <p align="left">
-                  In a span of 10 years, we’ve witnessed the inception and
-                  gain in the popularity of the blockchain technology and cryptocurriences. Various cryptocurrencies 
-                  have come up and evolved in a short span of time. Just like the regular stock market, the trends of different
-                  cryptocurrency coin prices is of great importance to the cryptocurrency traders and investors. 
-                  However, unlike the stock market analysis which has been going on for decades, the cryptocurrency market is
-                  still referred to as "highly volatile" thereby giving motivation to researchers to contribute to this theme. <br>
-                  In this project, data mining techniques were employed to understand different factors affecting Bitcoin and 
-                  Etherium, and models were built that can predict different future trends of the market. First, a 
-                  binary classification problem was posed (rise/fall of price in a day) and supervised learning techniques
-                  were employed on the dataset. 
-                  More advanced time-series based techniques were also explored that could predict future values. A comparison 
-                  with regular stock market is also presented.
-               </p>
-               <span class="categories"><i class="fa fa-tag"></i>Python3, Machine Learning, Time-series</span>
-		      </div>
-
-            <div class="link-box">
-               <a href="ppts/cryptocurrency.pdf" target="_blank">Details</a>
-		         <a class="popup-modal-dismiss">Close</a>
-            </div>
-
-	      </div> modal-09 End -->
-
-
-      </div> <!-- row End -->
-
-   </section> <!-- Portfolio Section End-->
-
-
-   <!-- Testimonials Section
-   ================================================== -->
-   <section id="testimonials">
-
-      <div class="text-container">
-
-         <div class="row">
-
-            <div class="two columns header-col">
-
-               <h1><span>Testimonials</span></h1>
-
-            </div>
-
-            <div class="ten columns flex-container">
-
-               <div class="flexslider">
-
-                  <ul class="slides">
-
-                     <li>
-                        <blockquote>
-                           <p>I had the pleasure to supervise Adarsh as an intern in a Linux Foundation open source project. 
-                              I tend to give my interns an open ended problem to solve and see how far they can go. 
-                              Adarsh is one of the rare students who not only has the drive to reach far but also the skills and 
-                              dedication to pull it off. His work to investigate the benefit of edge computing with an online 
-                              object recognition algorithm is both practical and insightful. I highly recommend Adarsh to anyone.
-                           </p>
-                           <cite>Wenjing Chu, Head of Open Source and Research at Futurewei (Huawei) Technologies and Member of the Technical Advisory Council at The Linux Foundation, Santa Clara, CA.</cite>
-                        </blockquote>
-                     </li> <!-- slide ends -->
-
-                  </ul>
-
-               </div> <!-- div.flexslider ends -->
-
-            </div> <!-- div.flex-container ends -->
-
-         </div> <!-- row ends -->
-
-       </div>  <!-- text-container ends -->
-
-   </section> <!-- Testimonials Section End-->
-
-
-   <!-- footer
-   ================================================== -->
-   <footer>
-      <section id="connect">
-
-      <div class="row">
-
-         <div class="twelve columns">
-
-            <ul class="social-links">
-               <li><a href="https://www.facebook.com/adarsh1001" target="_blank"><i class="fa fa-facebook"></i></a></li>
-               <!--<li><a href="#"><i class="fa fa-twitter"></i></a></li>-->
-               <!--<li><a href="#"><i class="fa fa-google-plus"></i></a></li>-->
-               <li><a href="https://www.linkedin.com/in/adarsh-pal-singh-3b1522172/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-               <!--<li><a href="#"><i class="fa fa-instagram"></i></a></li>-->
-               <!--<li><a href="#"><i class="fa fa-dribbble"></i></a></li>-->
-               <li><a href="https://github.com/adarsh1001" target="_blank"><i class="fa fa-github"></i></a></li>
-               <li><a href="mailto:adarshpalsingh1996@gmail.com"><i class="fa fa-envelope"></i></a></li>
-            </ul>
-
-            <ul class="copyright">
-               <li>&copy; Copyright 2014 CeeVee</li>
-               <li>Design by <a title="Styleshout" href="http://www.styleshout.com/">Styleshout</a></li>   
-            </ul>
-
-         </div>
-
-         <div id="go-top"><a class="smoothscroll" title="Back to Top" href="#home"><i class="icon-up-open"></i></a></div>
-
+          </li>
+        </ol>
       </div>
-      </section>
-   </footer> <!-- Footer End-->
+    </section>
 
-   <!-- Java Script
-   ================================================== -->
-   <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-   <script>window.jQuery || document.write('<script src="js/jquery-1.10.2.min.js"><\/script>')</script>
-   <script type="text/javascript" src="js/jquery-migrate-1.2.1.min.js"></script>
+    <!-- ───────────────────────────── STACK ──────────────────────────── -->
+    <section class="section section--tight" id="fluent">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker mono">02 <span>// fluent</span></p>
+          <h2>What I'm fluent in</h2>
+        </header>
+        <div class="stack">
+          <div class="stack__group">
+            <h3 class="mono">languages</h3>
+            <ul><li>Golang</li><li>Clojure</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 class="mono">data &amp; search</h3>
+            <ul><li>Elasticsearch</li><li>Postgres</li><li>Redis</li><li>BigQuery</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 class="mono">streaming &amp; pipelines</h3>
+            <ul><li>Kafka</li><li>Airflow</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 class="mono">interfaces</h3>
+            <ul><li>REST</li><li>gRPC</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3 class="mono">tooling</h3>
+            <ul><li>Docker</li><li>Git</li><li>Claude Code</li></ul>
+          </div>
+        </div>
+        <p class="stack__more"><span class="mono">…and more!</span> I'm a fast learner, so picking up a new language or tool is usually just a weekend away.</p>
+      </div>
+    </section>
 
-   <script src="js/jquery.flexslider.js"></script>
-   <script src="js/waypoints.js"></script>
-   <script src="js/jquery.fittext.js"></script>
-   <script src="js/magnific-popup.js"></script>
-   <script src="js/init.js"></script>
+    <!-- ──────────────────────────── TALKS ───────────────────────────── -->
+    <section class="section" id="published">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker mono">03 <span>// published</span></p>
+          <h2>Talks and papers</h2>
+          <p class="section__sub">From my research years at IIIT Hyderabad, where I worked on edge computing and machine learning on embedded devices.</p>
+        </header>
 
+        <div class="cards">
+          <article class="card card--wide">
+            <div class="card__img"><img src="assets/img/thesis.webp" alt="A live demo of the occupancy estimation system: a camera view of a lab room next to a terminal printing the estimated number of occupants" loading="lazy" width="900" height="436"></div>
+            <div class="card__body">
+              <p class="card__tag mono">thesis · M.S. by Research, IIIT Hyderabad 2020</p>
+              <h3>Machine Learning for IoT Applications: Sensor Data Analytics and Data Reduction Techniques</h3>
+              <p>My master's thesis, on using ML to make IoT systems smarter and more efficient. It brings together two pieces of work:</p>
+              <ul class="card__points">
+                <li>An occupancy estimation approach that runs ML on several non-intrusive sensor nodes in a room, with two new datasets created along the way.</li>
+                <li>An application-aware scheme that decides when a battery-powered sensor node actually needs to transmit. It cut transmissions dramatically with similar accuracy, and clearly beat Shewhart change detection.</li>
+              </ul>
+              <p class="card__links mono">
+                <a href="assets/docs/ms-thesis-2020.pdf" target="_blank" rel="noopener">thesis ↗</a>
+                <a href="https://iprsearch.ipindia.gov.in/RQStatus/PatentCertificatePDF.aspx?AppNo=MjAyMDQxMDE5MzIw&amp;FullPath=LVBhdGVudENlcnRpZmljYXRlMTEtMDItMjAyNi5wZGY=" target="_blank" rel="noopener">patent ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img"><img src="assets/img/paris.webp" alt="Adarsh speaking at a podium at OPNFV Plugfest in Paris" loading="lazy" width="640" height="640"></div>
+            <div class="card__body">
+              <p class="card__tag mono">talk · Paris 2019</p>
+              <h3>Edge Cloud-Native Cluster</h3>
+              <p>An intern lightning talk at the OPNFV Plugfest, held at Nokia Paris-Saclay, about the Raspberry Pi Kubernetes edge cluster I built during my LF internship. I was the only undergraduate speaker.</p>
+              <p class="card__links mono"><a href="assets/docs/opnfv-plugfest-2019.pdf" target="_blank" rel="noopener">slides ↗</a></p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img"><img src="assets/img/amsterdam.webp" alt="Adarsh presenting on stage at the Open Networking Summit in Amsterdam" loading="lazy" width="640" height="640"></div>
+            <div class="card__body">
+              <p class="card__tag mono">talk · Amsterdam 2018</p>
+              <h3>Edge of Tomorrow: Deploying Collaborative Machine Intelligence to the Edge</h3>
+              <p>A talk at the Open Networking Summit Europe. I was the only undergraduate speaker the Linux Foundation selected.</p>
+              <p class="card__links mono">
+                <a href="https://events19.linuxfoundation.org/wp-content/uploads/2017/12/Edge-of-Tomorrow.pdf" target="_blank" rel="noopener">slides ↗</a>
+                <a href="https://github.com/opnfv/clover/tree/master/edge/sample" target="_blank" rel="noopener">code ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img"><img src="assets/img/arduino.webp" alt="An Arduino Uno board next to the Python and scikit-learn logos" loading="lazy" width="640" height="640"></div>
+            <div class="card__body">
+              <p class="card__tag mono">paper · ACM SAC 2020</p>
+              <h3>Embedded ML-Based Data Reduction in Application-Specific Constrained IoT Networks</h3>
+              <p>Published at the 35th ACM Symposium on Applied Computing. It's the basis of <em>micro-learn</em> (see <a href="#building">Things I've built</a> below), a Python library that ports trained models to microcontrollers.</p>
+              <p class="card__links mono">
+                <a href="https://dl.acm.org/doi/abs/10.1145/3341105.3373967" target="_blank" rel="noopener">paper ↗</a>
+                <a href="https://www.youtube.com/watch?v=S2jiImdUiUE" target="_blank" rel="noopener">presentation ↗</a>
+                <a href="https://iprsearch.ipindia.gov.in/RQStatus/PatentCertificatePDF.aspx?AppNo=MjAyMDQxMDE5MzIw&amp;FullPath=LVBhdGVudENlcnRpZmljYXRlMTEtMDItMjAyNi5wZGY=" target="_blank" rel="noopener">patent ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img"><img src="assets/img/globecom.webp" alt="Adarsh at IEEE Globecom in Abu Dhabi" loading="lazy" width="640" height="640"></div>
+            <div class="card__body">
+              <p class="card__tag mono">paper · IEEE Globecom 2018</p>
+              <h3>ML-Based Occupancy Estimation Using Multivariate Sensor Nodes</h3>
+              <p>My first international paper, presented at the IEEE Globecom Workshops in Abu Dhabi. It counts the people in a room from low-cost, non-intrusive sensors (CO₂, temperature, light, sound, motion) with 98.4% accuracy, so HVAC can run on demand.</p>
+              <p class="card__links mono">
+                <a href="https://ieeexplore.ieee.org/document/8644432" target="_blank" rel="noopener">paper ↗</a>
+                <a href="assets/docs/globecom-2018.pdf" target="_blank" rel="noopener">slides ↗</a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── BUILDING ─────────────────────────── -->
+    <section class="section" id="building">
+      <div class="wrap">
+        <div class="archive__head">
+          <header class="section__head">
+            <p class="kicker mono">04 <span>// building</span></p>
+            <h2 id="archive-title">Things I've built</h2>
+            <p class="section__sub">Side projects and research builds from over the years, from microcontrollers to satellites.</p>
+          </header>
+          <div class="archive__nav">
+            <button class="archive__btn" type="button" data-dir="-1" aria-label="Scroll projects left" aria-controls="archive-track">←</button>
+            <button class="archive__btn" type="button" data-dir="1" aria-label="Scroll projects right" aria-controls="archive-track">→</button>
+          </div>
+        </div>
+        <ul class="archive" id="archive-track" tabindex="0" aria-labelledby="archive-title">
+          <li>
+            <img src="assets/img/micro-learn.webp" alt="" loading="lazy" width="640" height="427">
+            <div>
+              <h4>micro-learn</h4>
+              <p>A Python library that converts scikit-learn models into exact, microcontroller-optimized Arduino inference code, so trained models run in real time on tiny devices.</p>
+              <p class="archive__links">
+                <a class="mono" href="https://github.com/adarsh1001/micro-learn" target="_blank" rel="noopener">github ↗</a>
+                <a class="mono" href="https://medium.com/@adarshpalsingh1996/micro-learn-getting-started-with-machine-learning-on-arduino-52167bc34c1d" target="_blank" rel="noopener">blog ↗</a>
+              </p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/img/cluster.webp" alt="" loading="lazy" width="640" height="640">
+            <div>
+              <h4>Raspberry Pi Kubernetes edge cluster</h4>
+              <p>An Ansible-provisioned K8s cluster on a stack of Pis, built for the OPNFV Clover project.</p>
+              <a class="mono" href="https://github.com/opnfv/clover/tree/master/edge/sample" target="_blank" rel="noopener">github ↗</a>
+            </div>
+          </li>
+          <li>
+            <img src="assets/img/cansat.webp" alt="" loading="lazy" width="640" height="640">
+            <div>
+              <h4>CanSat 2018: world rank 24</h4>
+              <p>Built a can-sized satellite with eight teammates for the AAS and NASA's global competition. We dropped it from about 700m, and the egg in its payload landed without a scratch.</p>
+              <a class="mono" href="http://blogs.iiit.ac.in/cansat/" target="_blank" rel="noopener">team ↗</a>
+            </div>
+          </li>
+          <li>
+            <img src="assets/img/hand-segmentation.webp" alt="" loading="lazy" width="640" height="427" style="object-position: 50% 0">
+            <div>
+              <h4>Hand segmentation with RefineNet</h4>
+              <p>Hand segmentation in egocentric images. I implemented RefineNet from scratch in PyTorch to reproduce two CVPR papers.</p>
+              <a class="mono" href="https://github.com/adarsh1001/Hand_Segmentation_RefineNet" target="_blank" rel="noopener">github ↗</a>
+            </div>
+          </li>
+          <li>
+            <img src="assets/img/eigen.webp" alt="" loading="lazy" width="640" height="427">
+            <div>
+              <h4>Atlas Eigen</h4>
+              <p>A C++ class on top of Eigen that stores only one triangle of a symmetric matrix, which saves memory and work. Based on a CERN ATLAS GSoC project.</p>
+              <a class="mono" href="https://github.com/adarsh1001/Atlas_Eigen" target="_blank" rel="noopener">github ↗</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ──────────────────────────── ABOUT ───────────────────────────── -->
+    <section class="section" id="curious">
+      <div class="wrap about">
+        <figure class="about__photo">
+          <picture>
+            <source srcset="assets/img/adarsh.webp" type="image/webp">
+            <img src="assets/img/adarsh.jpg" alt="Adarsh Pal Singh smiling, with the Houses of Parliament behind him" width="800" height="1000" loading="lazy">
+          </picture>
+        </figure>
+
+        <div class="about__copy">
+          <header class="section__head">
+            <p class="kicker mono">05 <span>// curious</span></p>
+            <h2>About me</h2>
+          </header>
+          <p>I'm a backend engineer with more than six years of experience, mostly in Go and Clojure. I like work that sits between product and infrastructure: taking a feature like 15-minute delivery or an affordable meal assortment from a product doc to a system that handles real traffic.</p>
+          <p>Before Gojek I did research. I have a dual B.Tech and M.S. by Research in Electronics &amp; Communication from <b>IIIT Hyderabad</b>. My thesis was on machine learning for smarter, more efficient IoT systems. It led to two papers and an <b><a href="https://iprsearch.ipindia.gov.in/RQStatus/PatentCertificatePDF.aspx?AppNo=MjAyMDQxMDE5MzIw&amp;FullPath=LVBhdGVudENlcnRpZmljYXRlMTEtMDItMjAyNi5wZGY=" target="_blank" rel="noopener">Indian patent (No. 580374)</a></b>, and I graduated with the university's <b>Gold Medal</b> for the highest CGPA in my course.</p>
+
+          <ul class="honors">
+            <li><span class="honors__k mono">recognition</span><span>Featured on Gojek's Engineering Recognition Wall for key initiatives and system optimizations in GoFood Consumer Discovery.</span></li>
+            <li><span class="honors__k mono">promotions</span><span>Promoted early twice, to SDE II and SDE III, each six months ahead of schedule.</span></li>
+            <li><span class="honors__k mono">open source</span><span><a href="https://lists.opnfv.org/g/opnfv-tech-discuss/message/22669?p=%2C%2C%2C20%2C0%2C0%2C0%3A%3Acreated%2C%2Cgambia+award%2C20%2C2%2C0%2C29200459" target="_blank" rel="noopener">Gambia Community Award</a> from the Linux Foundation for contributions to OPNFV.</span></li>
+            <li><span class="honors__k mono">speaking</span><span>The only undergraduate speaker at Open Networking Summit Europe 2018 and the OPNFV Plugfest 2019.</span></li>
+            <li><span class="honors__k mono">patent</span><span><a href="https://iprsearch.ipindia.gov.in/RQStatus/PatentCertificatePDF.aspx?AppNo=MjAyMDQxMDE5MzIw&amp;FullPath=LVBhdGVudENlcnRpZmljYXRlMTEtMDItMjAyNi5wZGY=" target="_blank" rel="noopener">Indian Patent No. 580374</a>, from my master's thesis.</span></li>
+            <li><span class="honors__k mono">academics</span><span>Gold Medal at IIIT Hyderabad, CGPA 9.27.</span></li>
+            <li><span class="honors__k mono">space</span><span>World rank 24 at CanSat 2018, run by the AAS and NASA.</span></li>
+          </ul>
+
+          <h3 class="about__sub mono">trivia</h3>
+          <ul class="trivia">
+            <li><b class="trivia__big">5</b><span>My <a href="https://en.wikipedia.org/wiki/Erd%C5%91s_number" target="_blank" rel="noopener">Erdős number</a>.</span></li>
+            <li><b class="trivia__big" lang="ja">日本語</b><span>Intermediate command over the Japanese language. I've translated a few short manga and songs into English.</span></li>
+            <li><b class="trivia__big">Elden Lord</b><span>Avid gamer. Feel free to call me that.</span></li>
+            <li><b class="trivia__big">Fedora</b><span>Left Windows for Linux back in high school. It's what my PC runs today.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────── CONTACT ──────────────────────────── -->
+    <section class="section contact" id="reachable">
+      <div class="wrap">
+        <p class="kicker mono">06 <span>// reachable</span></p>
+        <h2 class="contact__title">Want to talk?</h2>
+        <p class="section__sub">I'm happy to talk about backend systems, search, or anything that runs at scale. Email is the fastest way to reach me.</p>
+        <div class="contact__mail">
+          <a class="contact__addr mono" href="mailto:adarshpal.singh@pm.me">adarshpal.singh@pm.me</a>
+          <button class="btn btn--ghost btn--sm copy" type="button" data-copy="adarshpal.singh@pm.me">copy</button>
+        </div>
+        <ul class="socials mono">
+          <li><a href="https://github.com/adarsh1001" target="_blank" rel="noopener">github/adarsh1001 ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/adarsh-pal-singh-3b1522172/" target="_blank" rel="noopener">linkedin ↗</a></li>
+          <!-- resume.pdf link hidden until the public version is ready: <li><a href="resume.pdf" target="_blank" rel="noopener">resume.pdf ↗</a></li> -->
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner mono">
+      <span>© <span id="year">2026</span> Adarsh Pal Singh</span>
+      <span>Plain HTML, CSS &amp; vanilla JS. No frameworks, no build step. Hosted on GitHub Pages.</span>
+      <a href="#top">back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/terminal.js" defer></script>
 </body>
-
 </html>
