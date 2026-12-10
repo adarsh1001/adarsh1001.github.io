@@ -73,7 +73,7 @@
     whoami: () => [
       '{w:Adarsh Pal Singh}',
       'Senior Software Engineer (Backend) · 6+ yrs · New Delhi, IN',
-      'Previously at {a:Gojek} building GoFood discovery: {g:millions of req/day}.',
+      'Previously at {a:Gojek}, working on GoFood discovery.',
     ],
     about: () => [
       'I build backend systems that need to be fast and correct at scale.',
