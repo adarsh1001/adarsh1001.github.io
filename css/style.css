@@ -351,7 +351,9 @@ kbd { font: inherit; border: 1px solid rgb(255 255 255 / .18); border-bottom-wid
   .job + .job .job__when::before { display: none; }
   .stack { grid-template-columns: 1fr 1fr; }
   .card { grid-template-columns: 1fr; }
-  .card__img { aspect-ratio: 16 / 9; }
+  .card__img { aspect-ratio: 4 / 3; }
+  .card__img img, .card__img--right img { object-position: 50% 15%; } /* square photos: keep heads in frame */
+  .card--wide .card__img { aspect-ratio: 16 / 9; }
   .about { grid-template-columns: 1fr; }
   .about__photo { position: static; max-width: 340px; }
   .honors li { grid-template-columns: 1fr; gap: .2rem; }
