@@ -78,10 +78,9 @@
       'Previously at {a:Gojek}, working on GoFood discovery.',
     ],
     about: () => [
-      'I build backend systems that need to be fast and correct at scale.',
-      'Mostly {b:Go} and {b:Clojure}, and a lot of {b:Elasticsearch}.',
-      'Before industry: B.Tech + M.S. by Research at {a:IIIT Hyderabad},',
-      'two papers, one patent, one gold medal.',
+      'I build backend systems that stay fast and reliable at scale.',
+      'Fluent in {b:Go} and {b:Clojure}. Relationship status: committed to {b:Postgres}, cached in {b:Redis}, stretched by {b:Elasticsearch}, and it\'s all a bit {b:Kafka}esque.',
+      'Before industry: B.Tech + M.S. by Research at {a:IIIT Hyderabad}, two papers, one patent, one gold medal.',
     ],
     experience: () => [
       '{a:2020–2026}  {w:Gojek (GoTo)}  Senior Software Engineer',
