@@ -10,6 +10,7 @@
   if (!body || !form || !input) return;
 
   let birjuAudio = null;
+  const SOULS_TITLE = 'tarnished@lands-between: ~';
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const RESUME = 'resume.pdf';
   const GITHUB = 'https://github.com/adarsh1001';
@@ -184,6 +185,7 @@
     if (!line) return;
     hist.push(line);
     if (isNuke(line)) { nuke(); return; }
+    if (souls.isTrigger(line)) { souls.enter(); return; }
     const [name0, ...args] = line.split(/\s+/);
     let name = alias[line] || alias[name0.toLowerCase()] || name0.toLowerCase();
     const fn = (weeb.on && weeb.cmds[name]) || cmds[name];
@@ -348,8 +350,8 @@
     function leave() {
       api.on = false;
       term.classList.remove('is-weeb');
-      if (title) title.textContent = normal.title;
-      if (ps) ps.textContent = normal.ps;
+      if (title) title.textContent = term.classList.contains('is-souls') ? SOULS_TITLE : normal.title;
+      if (ps) ps.textContent = term.classList.contains('is-souls') ? '✦' : normal.ps;
       stopRain();
       return ['{d:weeb mode off. sayonara (´• ω •`)ﾉ}'];
     }
@@ -361,6 +363,153 @@
       sudo: () => ['{r:muri muri!} not even senpai has root here. (╯°□°)╯'],
       hello: () => ['konnichiwa! (◕‿◕)ノ'],
     };
+    return api;
+  })();
+
+  /* ---------- easter egg: elden lord / elden ring (souls mode) ---------- */
+  // Typing a trigger opens a menu (no typing allowed) with Elden Ring-inspired banners.
+  // "Discover Lost Grace" leaves the menu but keeps the gold theme; "Exit" restores the normal terminal.
+  const souls = (() => {
+    const TRIGGERS = new Set(['elden lord', 'elden ring']);
+    const title = term.querySelector('.term__title');
+    const ps = term.querySelector('.term__ps');
+    const normal = { title: title?.textContent, ps: ps?.textContent };
+    const api = { menuOpen: false };
+    let busy = false, sel = 0, deaths = 0, menuEl = null;
+
+    const OPTIONS = [
+      { label: 'Discover Lost Grace', run: grace },
+      { label: 'Battle Malenia', run: malenia },
+      { label: 'Battle Living Jar', run: jar },
+      { label: 'Exit', run: leave },
+    ];
+
+    function loadFont() { // Cinzel is only needed here, so load it on first use
+      if (document.getElementById('font-cinzel')) return;
+      const l = document.createElement('link');
+      l.id = 'font-cinzel'; l.rel = 'stylesheet';
+      l.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap';
+      document.head.appendChild(l);
+    }
+
+    // Full-width banner across the terminal (YOU DIED, ENEMY FELLED, …). Resolves when it has faded out.
+    function banner(text, kind) {
+      return new Promise((resolve) => {
+        const b = document.createElement('div');
+        b.className = `souls-banner souls-banner--${kind}`;
+        b.setAttribute('aria-hidden', 'true');
+        b.innerHTML = '<span></span>';
+        b.firstChild.textContent = text;
+        term.appendChild(b);
+        const done = () => { b.remove(); resolve(); };
+        if (reduceMotion) setTimeout(done, 2200);
+        else b.addEventListener('animationend', done, { once: true });
+      });
+    }
+
+    function renderMenu() {
+      menuEl?.remove();
+      print(['', '{a:What will you do, Tarnished?}' + (deaths ? `  {d:(deaths to Malenia: ${deaths})}` : '')]);
+      menuEl = document.createElement('div');
+      menuEl.className = 'souls-menu';
+      menuEl.setAttribute('role', 'menu');
+      OPTIONS.forEach((o, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('role', 'menuitem');
+        btn.textContent = o.label;
+        btn.addEventListener('click', (e) => { e.stopPropagation(); choose(i); });
+        btn.addEventListener('mouseenter', () => select(i));
+        menuEl.appendChild(btn);
+      });
+      body.appendChild(menuEl);
+      body.scrollTop = body.scrollHeight;
+      select(sel);
+      api.focus();
+    }
+    function select(i) {
+      sel = (i + OPTIONS.length) % OPTIONS.length;
+      menuEl?.querySelectorAll('button').forEach((b, j) => b.classList.toggle('is-sel', j === sel));
+    }
+    api.focus = () => menuEl?.querySelectorAll('button')[sel]?.focus({ preventScroll: true });
+
+    async function choose(i) {
+      if (busy || !api.menuOpen) return;
+      busy = true;
+      select(i);
+      menuEl.remove(); menuEl = null;
+      echo(OPTIONS[i].label);
+      await OPTIONS[i].run();
+      busy = false;
+      if (api.menuOpen) renderMenu();
+    }
+
+    async function grace() {
+      await banner('LOST GRACE DISCOVERED', 'gold');
+      closeMenu();
+      print(['{a:Grace restored.} The terminal keeps its golden hue, Tarnished.', '{d:type} {g:elden ring} {d:to return, or pick} {g:Exit} {d:there to leave the Lands Between.}']);
+      input.focus({ preventScroll: true });
+    }
+    async function malenia() {
+      if (Math.random() < 0.01) {
+        await banner('GREAT ENEMY FELLED', 'gold');
+        print(['{a:Malenia, Blade of Miquella, has fallen.}', `{d:a 1% chance, and you took it${deaths ? ` after ${deaths} death${deaths > 1 ? 's' : ''}` : ' on your first try'}. let me solo her? you just did.}`]);
+        deaths = 0;
+      } else {
+        deaths++;
+        await banner('YOU DIED', 'red');
+        print(['{d:"I am Malenia, Blade of Miquella." Waterfowl Dance. Again.}']);
+      }
+    }
+    async function jar() {
+      await banner('ENEMY FELLED', 'gold');
+      print(['{d:The Living Jar shatters. It never stood a chance.}']);
+    }
+    function closeMenu() {
+      api.menuOpen = false;
+      term.classList.remove('is-souls-menu');
+    }
+    function leave() {
+      closeMenu();
+      term.classList.remove('is-souls');
+      if (title) title.textContent = normal.title;
+      if (ps) ps.textContent = normal.ps;
+      print(['{d:You leave the Lands Between. Farewell, Tarnished.}']);
+      input.focus({ preventScroll: true });
+      return Promise.resolve();
+    }
+
+    api.isTrigger = (line) => TRIGGERS.has(line.toLowerCase().replace(/\s+/g, ' '));
+    api.enter = () => {
+      if (api.menuOpen) return;
+      if (weeb.on) weeb.toggle(); // one easter egg at a time
+      loadFont();
+      body.innerHTML = '';
+      api.menuOpen = true;
+      sel = 0;
+      term.classList.add('is-souls', 'is-souls-menu');
+      if (title) title.textContent = SOULS_TITLE;
+      if (ps) ps.textContent = '✦';
+      input.blur();
+      print(['{a:Arise now, ye Tarnished.}', '{d:↑/↓ to choose, enter to confirm.}']);
+      renderMenu();
+    };
+
+    // Keyboard control of the menu (typing is disabled while it is open).
+    term.addEventListener('keydown', (e) => {
+      if (!api.menuOpen) return;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (!busy) { select(sel + (e.key === 'ArrowDown' ? 1 : -1)); api.focus(); }
+      } else if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        choose(sel);
+      } else if (/^[1-4]$/.test(e.key)) {
+        choose(+e.key - 1);
+      } else if (e.key === 'Escape') {
+        choose(OPTIONS.length - 1);
+      }
+    });
     return api;
   })();
 
@@ -406,6 +555,7 @@
   // Click anywhere in the terminal (that isn't a link or a text selection) focuses the prompt.
   term.addEventListener('click', (e) => {
     if (e.target.closest('a') || String(getSelection())) return;
+    if (souls.menuOpen) { souls.focus(); return; }
     input.focus({ preventScroll: true });
   });
 
@@ -416,7 +566,7 @@
     if (t.matches && t.matches('input, textarea, [contenteditable="true"]')) return;
     e.preventDefault();
     term.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
-    input.focus({ preventScroll: true });
+    if (souls.menuOpen) souls.focus(); else input.focus({ preventScroll: true });
   });
 
   /* ---------- boot sequence ---------- */

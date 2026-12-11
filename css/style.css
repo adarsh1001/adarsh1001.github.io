@@ -179,6 +179,39 @@ kbd { font: inherit; border: 1px solid rgb(255 255 255 / .18); border-bottom-wid
 .term__input input::placeholder { color: #4a525d; }
 .term { position: relative; transition: background-color .6s, border-color .6s; }
 .term__bar, .term__body, .term__input { position: relative; z-index: 1; }
+/* souls mode (terminal easter egg: `elden ring` / `elden lord`). Before weeb mode so weeb wins if both are on. */
+.term { container-type: inline-size; } /* lets the souls banner size itself to the terminal width */
+.term.is-souls {
+  color: #d8ccb0; border-color: #3d3322;
+  background: radial-gradient(ellipse 120% 70% at 50% 115%, rgb(217 180 95 / .13), transparent 60%), #0e0c09;
+  --t-green: #d9b45f; --t-blue: #cdbd9b; --t-amber: #e8cf8a; --t-dim: #7f7461; --t-red: #c0392b;
+}
+.term.is-souls .term__bar { background: #13100b; border-bottom-color: #2a2318; }
+.term.is-souls .term__body .w { color: #f1e6c8; }
+.term.is-souls .term__body .cmd::before { content: "✦ ~ "; }
+.term.is-souls .term__input input { color: #f1e6c8; caret-color: #d9b45f; }
+.term.is-souls-menu .term__input { visibility: hidden; }
+.souls-menu { display: grid; gap: .15rem; margin: .35rem 0 .5rem; justify-items: start; }
+.souls-menu button {
+  font: 500 .95rem/1.5 "Cinzel", Georgia, serif; letter-spacing: .06em; color: #b9ab8b;
+  background: none; border: 0; padding: .15rem 1.2rem .15rem 1rem; cursor: pointer; position: relative; text-align: left;
+}
+.souls-menu button::before { content: "◆"; position: absolute; left: 0; font-size: .55rem; top: .6rem; opacity: 0; color: #d9b45f; }
+.souls-menu button.is-sel { color: #f1e1a6; background: linear-gradient(90deg, rgb(217 180 95 / .18), transparent); }
+.souls-menu button.is-sel::before { opacity: 1; }
+.souls-menu button:focus-visible { outline: 1px solid rgb(217 180 95 / .5); outline-offset: 1px; }
+.souls-banner {
+  position: absolute; left: 0; right: 0; top: 50%; z-index: 3; transform: translateY(-50%); pointer-events: none;
+  padding: 1.6rem 1rem; text-align: center;
+  background: linear-gradient(transparent, rgb(0 0 0 / .82) 25%, rgb(0 0 0 / .82) 75%, transparent);
+  animation: souls-banner 3.2s ease forwards;
+}
+.souls-banner span { display: inline-block; white-space: nowrap; font: 500 clamp(1rem, 5.6cqi, 2.4rem)/1.1 "Cinzel", Georgia, serif; letter-spacing: .1em; animation: souls-text 3.2s ease forwards; }
+.souls-banner--red span { color: #a8201a; text-shadow: 0 0 18px rgb(168 32 26 / .45); }
+.souls-banner--gold span { color: #e3c477; text-shadow: 0 0 18px rgb(227 196 119 / .4); }
+@keyframes souls-banner { 0% { opacity: 0; } 18% { opacity: 1; } 78% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes souls-text { from { transform: scale(.96); } to { transform: scale(1.04); } }
+@media (prefers-reduced-motion: reduce) { .souls-banner, .souls-banner span { animation: none; } }
 /* weeb mode (terminal easter egg: `anime`) */
 .term__rain { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0; transition: opacity .6s; }
 .term__rain.is-on { opacity: .45; }
