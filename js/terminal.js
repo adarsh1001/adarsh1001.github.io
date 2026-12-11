@@ -9,6 +9,7 @@
   const term = document.getElementById('terminal');
   if (!body || !form || !input) return;
 
+  let birjuAudio = null;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const RESUME = 'resume.pdf';
   const GITHUB = 'https://github.com/adarsh1001';
@@ -166,6 +167,14 @@
     coffee: () => ['{a:☕} brewing… {d:418 I\'m a teapot}'],
     hello: () => ['hey there 👋 type {g:help} to look around.'],
     anime: () => weeb.toggle(),
+    birju: () => {
+      // Easter egg for a friend: a line of text plus a short sound clip (typing the command is the
+      // user gesture browsers need before they allow audio).
+      birjuAudio ||= new Audio('assets/audio/birju.mp3');
+      birjuAudio.currentTime = 0;
+      birjuAudio.play().catch(() => {});
+      return ['My good friend who loves {a:Genshin} ✨', '{d:♪ now playing: loose_screw.mp3}'];
+    },
   };
   const alias = { '?': 'help', man: 'help', work: 'experience', jobs: 'experience', exp: 'experience', skills: 'stack', papers: 'talks', mail: 'email', hi: 'hello', 'hire-me': 'hire', cls: 'clear', ll: 'ls', dir: 'ls', 'ls -la': 'ls', manga: 'anime', weeb: 'anime', otaku: 'anime' };
 
