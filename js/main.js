@@ -122,11 +122,11 @@
       })(t0);
       return;
     }
-    const end = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+    const end = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '', dec = +el.dataset.decimals || 0;
     const t0 = performance.now(), dur = 1400;
     (function step(t) {
       const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4);
-      el.textContent = pre + Math.round(end * e) + suf;
+      el.textContent = pre + (end * e).toFixed(dec) + suf;
       if (k < 1) requestAnimationFrame(step);
     })(t0);
   }

@@ -92,9 +92,9 @@
       '{d:→ details:} {g:cd experienced}',
     ],
     impact: () => [
-      '{g:millions} of requests/day on discovery APIs',
-      '{g:15 min} GoFood Flash delivery promise {d:(owned e2e)}',
-      '{g:Hemat}  GoFood\'s affordability initiative {d:(led backend)}',
+      '{g:100k+}  requests/min on discovery APIs',
+      '{g:10%}    MoM order growth on GoFood Flash {d:(owned e2e)}',
+      '{g:2.5×}   new-user activation on GoFood Hemat {d:(led backend)}',
       '{g:−30%}   p99 on menu search {d:(ES query + index partitioning)}',
       '{g:−25%}   p99 on restaurant listing {d:(concurrent downstreams)}',
       '{g:−30%}   load on Postgres {d:(caching layer)}',

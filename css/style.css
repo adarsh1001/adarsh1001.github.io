@@ -196,6 +196,7 @@ kbd { font: inherit; border: 1px solid rgb(255 255 255 / .18); border-bottom-wid
 .stat { padding: 1.4rem 1.4rem 1.2rem; border-left: 1px solid var(--line); }
 .stat:first-child { border-left: 0; }
 .stat dt { font: 500 .72rem/1 var(--font-mono); color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.stat dt .keep-case { text-transform: none; } /* so "MoM" isn't shown as "MOM" */
 .stat dd { margin: .7rem 0 .4rem; font: 700 clamp(1.9rem, 3.4vw, 2.6rem)/1 var(--font-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
 .stat p { margin: 0; font-size: .84rem; color: var(--text-2); line-height: 1.45; }
 

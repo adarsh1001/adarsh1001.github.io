@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adarsh.is/">
   <meta property="og:title" content="Adarsh Pal Singh · Senior Backend Engineer">
-  <meta property="og:description" content="Backend engineer building systems that serve millions of requests a day. Go, Clojure, Elasticsearch, Kafka.">
+  <meta property="og:description" content="Backend engineer building systems that serve tens of millions of requests a day. Go, Clojure, Elasticsearch, Kafka.">
   <meta property="og:image" content="https://adarsh.is/assets/img/adarsh.jpg">
   <meta name="twitter:card" content="summary">
 
@@ -93,7 +93,7 @@
           <p class="hero__lede">
             I build backend systems that stay fast and reliable at scale.
             For six years I worked on <strong>GoFood at Gojek</strong>: the homepage, search and
-            restaurant listings that handle <strong>millions of requests a day</strong>, and led the
+            restaurant listings that handle <strong>tens of millions of requests a day</strong>, and led the
             development of flagship products like GoFood Flash and GoFood Hemat.
           </p>
           <div class="hero__cta">
@@ -124,24 +124,24 @@
       <div class="wrap">
         <dl class="stats">
           <div class="stat">
-            <dt>scale</dt>
-            <dd><span data-words="Ones,Tens,Hundreds,Thousands,Millions">Millions</span></dd>
-            <p>of requests a day, served by the GoFood discovery APIs I worked on</p>
+            <dt>requests / min</dt>
+            <dd><span data-count="100" data-suffix="k+">100k+</span></dd>
+            <p>on the GoFood discovery systems I worked on</p>
           </div>
           <div class="stat">
-            <dt>flagship feature</dt>
-            <dd><span data-count="15" data-suffix=" min">15 min</span></dd>
-            <p>delivery with GoFood Flash, a premium mode I owned end to end</p>
+            <dt><span class="keep-case">MoM</span> order growth</dt>
+            <dd><span data-count="10" data-suffix="%">10%</span></dd>
+            <p>sustained in Flash orders, the 15&#8209;min delivery I owned end to end</p>
+          </div>
+          <div class="stat">
+            <dt>user growth</dt>
+            <dd><span data-count="2.5" data-decimals="1" data-suffix="×">2.5×</span></dd>
+            <p>in new-user activation via GoFood Hemat, where I led the backend</p>
           </div>
           <div class="stat">
             <dt>p99 latency</dt>
             <dd><span data-count="30" data-prefix="−" data-suffix="%">−30%</span></dd>
             <p>on dish search, by tuning ES queries and index partitioning</p>
-          </div>
-          <div class="stat">
-            <dt>citations</dt>
-            <dd><span data-count="130" data-suffix="+">130+</span></dd>
-            <p>of my published research, per Google Scholar</p>
           </div>
         </dl>
       </div>
@@ -171,9 +171,10 @@
                   <span class="mono muted">Sept 2021 — Apr 2026</span>
                 </div>
                 <ul class="bullets">
-                  <li>Maintained and evolved GoFood's discovery surfaces (the homepage, restaurant listings and search), which handle <b>millions of requests a day</b>.</li>
-                  <li>Owned <b>GoFood Flash</b> end to end, GoFood's <b>premium delivery offering</b> that promises food within 15 minutes. I led the backend and coordinated product, frontend and ML.</li>
-                  <li>Led the backend for <b>GoFood Hemat</b> (launched as GoFood Pas), the platform's <b>flagship affordability feature</b>. Its dish-first, all-inclusive pricing was a first in the industry and needed changes across the whole food ecosystem.</li>
+                  <li>Maintained and evolved GoFood's discovery surfaces (the homepage, restaurant listings and search), which handle <b>well over 100k requests a minute</b>.</li>
+                  <li>Owned <b>GoFood Flash</b> end to end, GoFood's <b>premium delivery offering</b> that promises food within 15 minutes. I led the backend and coordinated product, frontend and ML. It has sustained <b>10% month-on-month order growth</b>.</li>
+                  <li>Led the backend for <b>GoFood Hemat</b> (launched as GoFood Pas), the platform's <b>flagship affordability feature</b>. Its dish-first, all-inclusive pricing was a first in the industry and needed changes across the whole food ecosystem. It drove <b>2.5× new-user activation</b> and <b>4× funnel conversion</b>.</li>
+                  <li>Led the development of <b>GoFood Mode Hemat</b> (Saver), a delivery mode that offers a much lower delivery fee in exchange for a longer wait, using real-time order pooling and fleet optimizations. It grew to <b>~15% of GoFood orders</b> and contributed <b>~7% incremental completed orders</b>.</li>
                   <li>Cut <b>p99 latency by ~30%</b> on the heavy menu-item search API by rewriting the Elasticsearch queries and partitioning the index by traffic pattern, with zero downtime.</li>
                   <li>Refactored several downstream APIs on my own initiative so the service could call them <b>concurrently</b>. This cut the restaurant listing API's p99 by <b>~25%</b>.</li>
                   <li>Led the migration of personalization from Elasticsearch LTR to Turing, Gojek's in-house ML platform, so data scientists could iterate on models on their own.</li>
@@ -312,7 +313,7 @@
         <header class="section__head">
           <p class="kicker mono">03 <span>// published</span></p>
           <h2>Talks and papers</h2>
-          <p class="section__sub">From my research years at IIIT Hyderabad, where I worked on edge computing and machine learning on embedded devices.</p>
+          <p class="section__sub">From my research years at IIIT Hyderabad, where I worked on edge computing and machine learning on embedded devices. My research has been cited 130+ times.</p>
         </header>
 
         <div class="cards">
@@ -478,9 +479,11 @@
 
           <h3 class="about__sub mono">trivia</h3>
           <ul class="trivia">
-            <li><b class="trivia__big">5</b><span>My <a href="https://en.wikipedia.org/wiki/Erd%C5%91s_number" target="_blank" rel="noopener">Erdős number</a>.</span></li>
-            <li><b class="trivia__big" lang="ja">日本語</b><span>Intermediate command over the Japanese language. I've translated a few short manga and songs into English.</span></li>
-            <li><b class="trivia__big">Elden Lord</b><span>Avid gamer. Feel free to call me that.</span></li>
+            <li><b class="trivia__big">5</b><span>My <a href="https://en.wikipedia.org/wiki/Erd%C5%91s_number" target="_blank" rel="noopener">Erdős number</a>, via co-authors: me → Sachin Chaudhari → H. Vincent Poor → Marat Burnashev → Peter Fishburn → Paul Erdős.</span></li>
+            <li><b class="trivia__big">130+</b><span>Citations of my published research, per Google Scholar.</span></li>
+            <li><b class="trivia__big" lang="ja">日本語</b><span>Intermediate fluency in Japanese. I've translated a few short manga and songs into English.</span></li>
+            <li><b class="trivia__big">100+</b><span>Books read, from Sherlock Holmes and Agatha Christie to Dan Brown and classics like <i>The Great Gatsby</i>.</span></li>
+            <li><b class="trivia__big">Elden Lord</b><span>Avid gamer, feel free to call me by the above title. Went from a Game Boy to a PSP, and now play on a Steam Deck and a gaming PC.</span></li>
             <li><b class="trivia__big">Fedora</b><span>Left Windows for Linux back in high school. It's what my PC runs today.</span></li>
           </ul>
         </div>
