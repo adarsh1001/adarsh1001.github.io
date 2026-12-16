@@ -52,8 +52,7 @@
     'stack.json': () => cmds.stack(),
     'talks.md': () => cmds.talks(),
     'contact.txt': () => cmds.contact(),
-    // resume hidden until the public version is ready:
-    // 'resume.pdf': () => ['{d:binary file. try} {g:resume} {d:to open it.}'],
+    'resume.pdf': () => ['{d:binary file. try} {g:resume} {d:to open it.}'],
   };
 
   /* ---------- commands ---------- */
@@ -67,7 +66,7 @@
       '  {g:stack}         tools of the trade',
       '  {g:talks}         talks & papers',
       '  {g:contact}       how to reach me',
-      // '  {g:resume}        open resume.pdf', // hidden until the public resume is ready
+      '  {g:resume}        open resume.pdf',
       '  {g:theme} {d:[mode]}  auto | light | dark',
       '  {g:ls}, {g:cat}, {g:cd}, {g:clear}, {g:history} … and a few easter eggs',
       '{d:tip: ↑/↓ for history, tab to autocomplete}',
@@ -119,8 +118,7 @@
       `github    [github.com/adarsh1001](${GITHUB})`,
       `linkedin  [in/adarsh-pal-singh](${LINKEDIN})`,
     ],
-    // resume hidden until the public version is ready:
-    // resume: () => { window.open(RESUME, '_blank', 'noopener'); return ['{d:opening} resume.pdf {d:…}']; },
+    resume: () => { window.open(RESUME, '_blank', 'noopener'); return ['{d:opening} resume.pdf {d:…}']; },
     github: () => { window.open(GITHUB, '_blank', 'noopener'); return ['{d:opening github …}']; },
     linkedin: () => { window.open(LINKEDIN, '_blank', 'noopener'); return ['{d:opening linkedin …}']; },
     email: () => { location.href = 'mailto:' + EMAIL; return [`{d:composing mail to} ${EMAIL}`]; },
